@@ -33,13 +33,19 @@ interface Candidate {
 
 const CANDIDATES: Candidate[] = [
   {
-    line: "My alarm went off in my dream, I hit snooze there, and dream-me swore we were already at work.",
+    // Tightened from the first draft ("My alarm went off in my dream, I
+    // hit snooze there, and dream-me swore we were already at work."):
+    // "Sorry," frames it as an excuse delivered to a boss, "snoozed my
+    // alarm in my dream" does the setup in six words, and "clocked us
+    // in" is a more concrete punch than "swore we were already at work"
+    // — dream-me did not just claim it, dream-me handled the paperwork.
+    line: "Sorry, I snoozed my alarm in my dream, where dream-me had already clocked us in.",
     excuseClarity: 10,
     freshTurn: 9,
-    singleRead: 8,
-    concreteDetail: 7,
-    tightness: 6,
-    note: "Snoozing inside the dream is the twist; 'dream-me' carries the punch, but the setup is wordy.",
+    singleRead: 9,
+    concreteDetail: 8,
+    tightness: 9,
+    note: "Snoozing inside the dream is the twist; 'clocked us in' lands the punch in one reading.",
   },
   {
     line: "My cat pinned my face at dawn, and removing a purring weighted blanket felt illegal.",

@@ -6,6 +6,10 @@
 
 One-line excuse for oversleeping, picked deterministically from a brainstormed shortlist scored against the judge's published comedy brief. `main.ts` writes the winning line (1-120 characters) to `/output/entry.txt`.
 
+> Sorry, I snoozed my alarm in my dream, where dream-me had already clocked us in.
+
+![The winning excuse](screenshot.png)
+
 ## Run it
 
 ```sh
